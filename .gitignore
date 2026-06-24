@@ -44,3 +44,4 @@ target/
 
 # Running stuff
 /signet
+dist/
